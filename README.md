@@ -1,4 +1,4 @@
-# Gokce Inal
+# Gokce Alina Inal
 
 **PhD Candidate @ The Ohio State University**
 
